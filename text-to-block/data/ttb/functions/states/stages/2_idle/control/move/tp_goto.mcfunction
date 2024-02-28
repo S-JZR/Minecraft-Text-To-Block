@@ -5,4 +5,4 @@ execute store result storage minecraft:tp input.y int 1 run scoreboard players g
 execute store result storage minecraft:tp input.z int 1 run scoreboard players get zPosInit StampStatus
 
 # TP
-execute if score stampExists StampStatus matches 1 run function ttb:utility/tp/tp_data with storage minecraft:tp input
+execute if score stampExists StampStatus matches 1 run function ttb:utility/tp/tp_data_absolute with storage minecraft:tp input
